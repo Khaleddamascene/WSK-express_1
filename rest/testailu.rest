@@ -1,0 +1,15 @@
+GET http://127.0.0.1:3000/
+
+### testataan post POST http://127.0.0.1:3000/ Content-Type: application/json
+
+
+
+
+### testataan post
+POST http://127.0.0.1:3000/
+Content-Type: application/json
+
+{
+  "nimi":"Khaled"
+}
+
